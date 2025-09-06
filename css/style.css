@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(../asset/pokemon-party.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contenitore-img {
+    filter: drop-shadow(30px 10px 4px #0f0f0f);
+    /* filter: drop-shadow(0 -6mm 4mm rgb(160, 0, 210));  */
+    /* filter: drop-shadow(0 0 0.75rem crimson); */
+}
+
+button {
+    transition: transform 0.2s;
+}
+
+button:active {
+    transform: scale(0.95);
+}

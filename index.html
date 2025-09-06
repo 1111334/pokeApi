@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="flex justify-center items-center">
+
+
+    <!--full container-->
+    <div class="w-[1000px] h-[900px] bg-contain bg-center bg-[url('asset/sfondo-pokemon.png')] bg-no-repeat relative">
+        <!-- scheda sinistra -->
+        <!--button pokemon random-->
+        <button id="randomBtn"
+            class="absolute top-[171px] left-[96px] rounded-full h-[75px] w-[75px] bg-[#26A4F1] 
+            border-[5px] border-[#D7BAD1] font-bold text-black text-[13px]">
+            Random
+        </button>
+        <div class="absolute top-[300px] left-[117px]">
+            <div
+                class="w-[385px] h-[300px] bg-[#D7D7D7] bg-cover bg-center bg-[url('asset/poke.jpg')] bg-no-repeat flex justify-center items-center">
+                <div class="contenitore-img" id="img"></div>
+            </div>
+            <p class="flex justify-center items-center bg-green-600 p-3 border border-black mt-3 w-full text-white font-extrabold h-20"
+                id="namePokemon"></p>
+        </div>
+
+        <!-- scheda destra -->
+        <div class="absolute top-[320px] right-[85px] flex flex-col justify-center items-center" id="dive">
+            <input id="numberPokemon" type="text" class="bg-[#1B1919] w-[290px] mb-5 p-10 text-white rounded-xl">
+            <div class="mb-2" id=>
+
+                <button id="n0" value="0"
+                    class="border-2  border-black  p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">0</button>
+                <button id="n1" value="1"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">1</button>
+                <button id="n2" value="2"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">2</button>
+                <button id="n3" value="3"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">3</button>
+                <button id="n4" value="4"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">4</button>
+            </div>
+            <div>
+
+                <button id="n5" value="5"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">5</button>
+                <button id="n6" value="6"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">6</button>
+                <button id="n7" value="7"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">7</button>
+                <button id="n8" value="8"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">8</button>
+                <button id="n9" value="9"
+                    class="border-2  border-black   p-4 bg-[#27A6F5] text-white font-extrabold text-2xl ">9</button>
+            </div>
+
+            <button class="text-center bg-green-600 p-4 border-2 border-black mt-3 w-full text-white font-extrabold"
+                id="enterBtn">ENTER</button>
+
+        </div>
+
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
